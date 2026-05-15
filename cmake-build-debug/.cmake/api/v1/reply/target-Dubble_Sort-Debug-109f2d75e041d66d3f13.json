@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "BST.exe"
+			"path" : "Dubble_Sort.exe"
 		},
 		{
-			"path" : "BST.pdb"
+			"path" : "Dubble_Sort.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -27,7 +27,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 6,
+				"line" : 7,
 				"parent" : 0
 			}
 		]
@@ -38,7 +38,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi"
+					"fragment" : "-g -fdiagnostics-color=always"
 				}
 			],
 			"language" : "CXX",
@@ -56,28 +56,28 @@
 			]
 		}
 	],
-	"id" : "BST::@6890427a1f51a3e7e1df",
+	"id" : "Dubble_Sort::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "/DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -MDd -Zi",
+				"fragment" : "-g",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "/machine:X86 /debug /INCREMENTAL /subsystem:console",
+				"fragment" : "",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
 				"role" : "libraries"
 			}
 		],
 		"language" : "CXX"
 	},
-	"name" : "BST",
-	"nameOnDisk" : "BST.exe",
+	"name" : "Dubble_Sort",
+	"nameOnDisk" : "Dubble_Sort.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -96,7 +96,13 @@
 			"name" : "Header Files",
 			"sourceIndexes" : 
 			[
-				1,
+				1
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
 				2
 			]
 		}
@@ -111,13 +117,13 @@
 		},
 		{
 			"backtrace" : 1,
-			"path" : "Noder.h",
+			"path" : "dubbleSort.h",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 1,
-			"path" : "SearchElement.h",
-			"sourceGroupIndex" : 1
+			"path" : "graph.py",
+			"sourceGroupIndex" : 2
 		}
 	],
 	"type" : "EXECUTABLE"

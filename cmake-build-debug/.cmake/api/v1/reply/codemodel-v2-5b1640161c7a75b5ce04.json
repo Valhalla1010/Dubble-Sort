@@ -27,7 +27,7 @@
 					[
 						0
 					],
-					"name" : "BST",
+					"name" : "Dubble_Sort",
 					"targetIndexes" : 
 					[
 						0
@@ -38,9 +38,9 @@
 			[
 				{
 					"directoryIndex" : 0,
-					"id" : "BST::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-BST-Debug-a9ca7899f21626da24ca.json",
-					"name" : "BST",
+					"id" : "Dubble_Sort::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Dubble_Sort-Debug-109f2d75e041d66d3f13.json",
+					"name" : "Dubble_Sort",
 					"projectIndex" : 0
 				}
 			]
@@ -49,12 +49,12 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/binary-search-tree/BST/cmake-build-debug",
-		"source" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/binary-search-tree/BST"
+		"build" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug",
+		"source" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort"
 	},
 	"version" : 
 	{
 		"major" : 2,
-		"minor" : 6
+		"minor" : 4
 	}
 }
